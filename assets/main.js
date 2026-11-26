@@ -1,14 +1,13 @@
 /* Static content remains readable when JavaScript is unavailable. */
 (() => {
   const english = {
-    skip: 'Skip to content', home: 'Home', blog: 'My Blog', role: 'PhD student · School of Software Technology', school: 'Zhejiang University',
-    incoming: '2026 National Scholarship recipient', navAbout: 'About', navEducation: 'Education', navPublications: 'Research', navProjects: 'Projects', navHonors: 'Honors', doctoral: 'PhD student',
+    skip: 'Skip to content', home: 'Home', blog: 'My Blog', school: 'School of Software Technology, Zhejiang University',
+    incoming: '2026 National Scholarship recipient', navAbout: 'About', navEducation: 'Education', navPublications: 'Research', navProjects: 'Projects', navHonors: 'Honors',
     email: 'Academic email', print: 'Print CV ↗', updated: 'Updated · November 2026',
     heroSubtitle: 'Understanding, generation, and interaction across modalities.',
-    intro: 'I am a PhD student (year 0) at the School of Software Technology, Zhejiang University.',
     viewResearch: 'Explore my research',
-    educationTitle: 'Education', educationNote: 'Education', zju: 'Zhejiang University', admitted: 'Admitted · Incoming', doctoral: 'PhD student',
-    zjuDegree: 'School of Software Technology · PhD student (year 0)', zjuDate: 'Enrollment planned for September 2027', upc: 'China University of Petroleum (East China)',
+    educationTitle: 'Education', educationNote: 'Education', zju: 'Zhejiang University',
+    zjuSchool: 'School of Software Technology', upc: 'China University of Petroleum (East China)',
     undergraduate: 'Undergraduate', upcDegree: 'Qingdao Institute of Software · Computer Science and Technology · B.Eng. (expected)', upcDate: 'September 2023 — June 2027 (expected)', cspTitle: 'CCF Certified Software Professional', cspDescription: 'Programming proficiency in C / C++', points: 'points',
     researchTitle: 'Research Experience', conferenceGroup: 'Conference Papers', journalGroup: 'Journal Articles', patentGroup: 'Patent', publicationNote: '* Equal contribution', filterAll: 'All', filterLead: 'First / Co-first author', filterOther: 'Collaborations',
     accepted: 'Accepted', cofirst: 'Co-first author', first: 'First author', fifth: 'Fifth author', sixth: 'Sixth author', computerEngineering: 'Computer Engineering',
@@ -29,7 +28,7 @@
     honorsTitle: 'Honors & awards', award1: '11th Network Technology Challenge', award2: '17th China College Students Service Outsourcing Innovation and Entrepreneurship Competition', award3: '10th Network Technology Challenge', award4: '14th China Software Cup Software Design Competition', award5: 'Chinese Collegiate Computing Competition — Computing Design', award6: 'National Digital Media Technology and Creative Works Competition', award7: 'First-Class Comprehensive Scholarship & Outstanding Student', award8: 'Mathematical Contest in Modeling (MCM)', award9: 'China Undergraduate Mathematical Contest in Modeling', mcmAward: 'Successful Participant · S Award', network2026Award: 'National Second Prize · East China Regional First and Second Prizes', network2025Award: 'National Second Prize · East China Regional First and Second Prizes', modelingThird: 'Shandong Regional Third Prize', digitalMediaAwards: 'National Third Prize × 2 · Shandong Regional Second Prize × 2',
     nationalSecond: 'National Second Prize', nationalThirdLead: 'National Third Prize · Listed first in the team', provincialFirst: 'Provincial First Prize', twoThird: 'National Third Prize × 2', team: 'Team', individual: 'Individual',
     patentTitle: 'Invention patent', patentName: 'A Video-Music Aesthetic Evaluation Method Based on Cross-Attention and Weakly Supervised Learning', patentDescription: 'Granted',
-    footerText: 'PhD student (year 0) · School of Software Technology, Zhejiang University', source: 'Source code ↗', backTop: 'Back to top ↑'
+    source: 'Source code ↗', backTop: 'Back to top ↑'
   };
   const translated = [...document.querySelectorAll('[data-i18n]')];
   const chinese = new Map(translated.map(node => [node, node.textContent]));
