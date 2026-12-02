@@ -3,7 +3,7 @@
   const english = {
     skip: 'Skip to content', home: 'Home', blog: 'My Blog', school: 'School of Software Technology, Zhejiang University',
     incoming: '2026 National Scholarship recipient', navAbout: 'About', navEducation: 'Education', navPublications: 'Research', navProjects: 'Projects', navHonors: 'Honors',
-    email: 'Academic email', print: 'Print CV ↗', updated: 'Updated · November 2026',
+    email: 'Academic email', print: 'Print CV ↗', updated: 'Updated · December 2026',
     heroSubtitle: 'Understanding, generation, and interaction across modalities.',
     viewResearch: 'Explore my research',
     educationTitle: 'Education', educationNote: 'Education', zju: 'Zhejiang University',
@@ -16,7 +16,6 @@
     memaSummary: 'Studies music aesthetics in visual contexts with the VMAE-Sets dataset, cross-modal imagination, and guided cross-attention to model audiovisual narrative relationships.',
     anomalySummary: 'Video anomaly detection through spatial–temporal feature relocalization and calibrated trajectory modeling.',
     industrialSummary: 'Introduces WBID-3K and WBID-DETR for automatic impurity detection in water sample bags under complex industrial conditions.',
-    ongoing: 'Ongoing research / Under review', uniscgStatus: 'First author · AAAI 2027 · Under review', underReview: 'Under review',
     uniscgSummary: 'A unified image-generation framework for salient and camouflaged objects, combining attributed attention steering, depth-aware routing, and attribution-prior constraints to control object–background relationships.',
     darSummary: 'We propose a multi-agent framework for scenario-level movie dubbing and introduce a benchmark covering 100 movies, about 120 hours of speech, and 2,400 scenarios. A closed-loop Director, Actor, and Reviewer architecture combines emotion modeling and iterative feedback to improve cross-character emotional consistency.',
     projectsTitle: 'Project experience', projectsNote: 'Project experience', baiduFund: 'Nov 2026 — Oct 2027 · Baidu Songguo Fund', baiduProjectDescription: 'Research on Agent post-training and scaling as part of the Baidu Songguo Fund project.',

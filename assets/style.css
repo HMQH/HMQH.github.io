@@ -22,7 +22,8 @@
 .csp-score{display:flex;align-items:baseline;gap:7px;color:var(--accent)}
 .csp-score strong{font:normal 35px/1.2 var(--serif)}
 .csp-score span{font-size:10px;color:var(--muted)}
-.publication:not(.compact-publication){display:block;padding:29px 0}
+.publication:not(.compact-publication){padding:29px 0}
+.publication:not(.compact-publication,[hidden]){display:block}
 .pub-content h3{font-size:15px}
 .pipeline-figure{margin:17px 0 15px;min-width:0}
 .pipeline-figure>a{display:block;border:1px solid var(--line);border-radius:4px;background:white;padding:12px;overflow:hidden;transition:border-color .2s}
